@@ -10,6 +10,9 @@ This action reads list of students from XML file(Resources/TestData.xml). This p
 This action allows you to create new student and saves in Resources/TestData.xml
 ### Home->PostListOfStudents
 You can post list of students from this Action.
+### Home->ToDoTask
+This Action returns Two views: Create View and Partial List View(ShowTodoTasks). 
+
 
 ### DAL.cs
 This is business logic class. Methods for saving and reading to/from XML file are defined here.
