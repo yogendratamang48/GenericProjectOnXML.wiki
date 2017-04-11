@@ -5,7 +5,7 @@ This is my initiative project to create CRUD functionality over XML file. You ca
 ### Home->Index
 Index Action has a textbox. This textbox has feature of suggestion.
 ### Home->ShowStudents
-This action reads list of students from XML file(Resources/TestData.xml)
+This action reads list of students from XML file(Resources/TestData.xml). This page implements Datatable
 ### Home->NewStudent
 This action allows you to create new student and saves in Resources/TestData.xml
 ### Home->PostListOfStudents
